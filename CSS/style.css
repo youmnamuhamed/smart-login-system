@@ -1,0 +1,119 @@
+body {
+  background-color: #24353f;
+}
+.login-title {
+  font-family: "Titillium Web" sans-serif;
+  color: #17a2b8;
+  font-size: 40px;
+  font-weight: 500;
+}
+.signup-title {
+  font-family: "Titillium Web" sans-serif;
+  color: #17a2b8;
+  font-size: 40px;
+  font-weight: 500;
+}
+.login-card {
+  width: 850px;
+  max-width: 95%;
+  height: 450px;
+  background: #24353f;
+  border-radius: 6px;
+  padding: 48px;
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.65), 0 8px 20px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+.signup-card {
+  width: 850px;
+  max-width: 95%;
+  height: 520px;
+  background: #24353f;
+  border-radius: 6px;
+  padding: 48px;
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.65), 0 8px 20px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.form-control:focus {
+  border-width: 2px;
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.1rem rgba(25, 170, 180, 0.06) !important;
+  outline: none;
+}
+.btn-outline-info {
+  color: #17a2b8;
+  background-color: transparent;
+  background-image: none;
+  border-color: #17a2b8;
+}
+.btn:hover {
+  background-color: #17a2b8;
+}
+
+.signup-link {
+  font-family: "Titillium Web" sans-serif;
+}
+
+.signup-link a {
+  color: white;
+  font-family: "Titillium Web" sans-serif;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.topbar {
+  background: #24353f;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 0.6rem 1rem;
+}
+.brand {
+  color: #e6f7f8;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+.btn-logout {
+  border: 2px solid #8c7824;
+  color: #ffffff;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 6px;
+  box-shadow: none;
+}
+.btn-logout:hover {
+  background: #ffc107;
+  color: #fff;
+}
+
+.page-wrap {
+  min-height: calc(100vh - 64px);
+  padding: 3rem 1rem;
+}
+
+.welcome-card {
+  width: 760px;
+  max-width: 92%;
+  background: #24353f;
+  border-radius: 6px;
+  padding: 40px 30px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65),
+    -18px 10px 40px rgba(0, 0, 0, 0.55);
+}
+
+.welcome-text {
+  font-size: 44px;
+  color: #17a2b8;
+  font-weight: 600;
+  text-transform: none;
+}
+
+@media (max-width: 720px) {
+  .welcome-text {
+    font-size: 26px;
+  }
+  .welcome-card {
+    padding: 26px;
+  }
+}

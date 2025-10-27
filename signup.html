@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login System</title>
+
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap d-flex justify-content-center my-5">
+      <div class="signup-card">
+        <div class="signup-title text-center">SignUp</div>
+        <form class="px-1 px-md-4">
+          <div class="form-floating">
+            <input
+              id="name"
+              type="text"
+              class="form-control my-3 bg-transparent"
+              placeholder="Enter your name"
+              required
+            />
+            <label for="name" class="text-secondary">Enter your name</label>
+          </div>
+          <div class="form-floating">
+            <input
+              id="email"
+              type="email"
+              class="form-control my-3 bg-transparent"
+              placeholder="Enter your email"
+              required
+            />
+            <label for="email" class="text-secondary">Enter your email</label>
+          </div>
+          <div class="form-floating">
+            <input
+              id="password"
+              type="password"
+              class="form-control my-3 bg-transparent"
+              placeholder="Enter your password"
+              required
+            />
+            <label for="password" class="text-secondary"
+              >Enter your password</label
+            >
+          </div>
+
+          <p id="errorMsg" class="text-center text-danger"></p>
+
+          <button
+            type="submit"
+            class="btn btn-outline-info w-100 my-3"
+            id="signUpBtn"
+          >
+            Sign Up
+          </button>
+
+          <div class="signin-link text-white text-center my-2">
+            You have an account?
+            <a
+              href="login.html"
+              class="text-center text-decoration-none text-white"
+              id="signin-link"
+              >Sign In</a
+            >
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
